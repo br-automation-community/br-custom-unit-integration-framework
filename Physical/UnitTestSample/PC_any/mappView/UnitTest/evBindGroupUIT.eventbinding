@@ -1,0 +1,564 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EventBindingSet id="evBindGroupUIT" xmlns="http://www.br-automation.com/iat2014/eventbinding/v2" xmlns:types="http://www.br-automation.com/iat2015/widgetTypes/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <Bindings>    
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem1" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.AddItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="1" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem2" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.AddItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="2" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem3" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.AddItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="3" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem4" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.AddItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="4" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem5" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.AddItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="5" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem6" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.AddItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="6" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem7" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.AddItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="7" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem8" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.AddItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="8" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem9" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.AddItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="9" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem10" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.AddItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="10" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem11" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.AddItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="11" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem12" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.AddItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="12" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem13" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.AddItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="13" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem14" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.AddItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="14" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem15" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.AddItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="15" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem16" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.AddItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="16" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem17" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.AddItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="17" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem18" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.AddItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="18" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem19" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.AddItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="19" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem20" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.AddItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="20" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem21" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.AddItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="21" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem22" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.AddItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="22" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem23" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.AddItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="23" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem24" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.AddItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="24" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem25" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.AddItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="25" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem1" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.CfgItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="1" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem2" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.CfgItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="2" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem3" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.CfgItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="3" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem4" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.CfgItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="4" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem5" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.CfgItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="5" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem6" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.CfgItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="6" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem7" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.CfgItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="7" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem8" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.CfgItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="8" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem9" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.CfgItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="9" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem10" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.CfgItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="10" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem11" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.CfgItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="11" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem12" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.CfgItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="12" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem13" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.CfgItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="13" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem14" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.CfgItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="14" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem15" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.CfgItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="15" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem16" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.CfgItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="16" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem17" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.CfgItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="17" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem18" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.CfgItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="18" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem19" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.CfgItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="19" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem20" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.CfgItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="20" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem21" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.CfgItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="21" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem22" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.CfgItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="22" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem23" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.CfgItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="23" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem24" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.CfgItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="24" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem25" event="DoubleClick" />
+            <EventHandler>
+                <Action>
+                    <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.CfgItemIdx" >
+                        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="25" />
+                    </Target>
+                </Action>
+            </EventHandler>
+        </EventBinding>
+    
+    <!--
+    <EventBinding>
+      <Source xsi:type="" event="" />
+      <EventHandler>
+        <Action>
+          <Target xsi:type="">
+            <Method xsi:type="" />
+          </Target>
+        </Action>
+      </EventHandler>
+    </EventBinding>
+    -->
+
+    <!-- **********************************************************
+			 * source templates => copy them to your EventBinding Source
+		     * change elements to your requirements
+		     * for further possible Events refer to help system
+		     ********************************************************** -->
+    <!--<Source xsi:type="opcUa.Event" refId="::Program:boolVariableEvent" event="ValueChanged" />-->
+
+    <!--<Source xsi:type="session.Event" refId="sessionVariable" event="ValueChanged" />-->
+
+    <!--<Source xsi:type="widgets.brease.Button.Event" contentRefId="Content1" widgetRefId="Button1" event="Click" />-->
+
+    <!-- **********************************************************
+		      * target templates => copy them to your EventBinding Action
+		      * change elements to your requirements 
+		      * for further possible Actions refer to help system
+		      ********************************************************** -->
+    <!--<Target xsi:type="opcUa.NodeAction" refId="::Program:Variable1" >
+			<Method xsi:type="opcUa.NodeAction.SetValueNumber" value="37.1" />
+		</Target>-->
+
+    <!--<Target xsi:type="session.VariableAction" refId="Variable1" >
+			<Method xsi:type="session.VariableAction.SetValueNumber" value="4.8" />
+		</Target>-->
+
+    <!--<Target xsi:type="clientSystem.Action">
+		    <Method xsi:type="clientSystem.Action.OpenDialog" dialogId="dialog1" mode="modal" />
+		</Target>-->
+
+    <!--<Target xsi:type="clientSystem.Action">
+			<Method xsi:type="clientSystem.Action.Navigate" pageId="Page1" />
+		</Target>-->
+
+    <!--<Target xsi:type="widgets.brease.Button.Action" contentRefId="Content1" widgetRefId="Button1" >
+			<Method xsi:type="widgets.brease.Button.Action.SetEnable" value="true" />
+		</Target>-->
+
+    <!--<Target xsi:type="clientSystem.Action">
+			<Method xsi:type="clientSystem.Action.ShowMessageBox" type="OKCancel" message="Messagetext" header="Warning!" icon="Warning"  />
+		</Target>
+		<Result>
+			<ResultHandler condition="result = 4">
+				
+			</ResultHandler>
+		</Result>-->
+
+    </Bindings>
+</EventBindingSet>

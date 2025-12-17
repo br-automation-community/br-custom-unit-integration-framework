@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BindingsSet id="bindHeader" xmlns="http://www.br-automation.com/iat2015/binding/engineering/v2" xmlns:bt="http://www.br-automation.com/iat2015/bindingListTypes/engineering/v2" xmlns:be="http://www.br-automation.com/iat2015/bindingListEmbedded/engineering/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <Bindings>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Current.Test.TestSuite" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conHeader" widgetRefId="txtOpRunningTest" attribute="value" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Current.Test.RunTime" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conHeader" widgetRefId="numOpRunTime" attribute="value" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Current.Test.TestCases" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conHeader" widgetRefId="numOpTestCases" attribute="value" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Current.Test.AssertFailed" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conHeader" widgetRefId="numOpAssertsFailed" attribute="value" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Current.Test.AssertPassed" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conHeader" widgetRefId="numOpAssertsPassed" attribute="value" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Current.Test.Active" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conHeader" widgetRefId="txtOpRunningTest" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Current.Test.Active" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conHeader" widgetRefId="numOpTestCases" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Current.Test.Active" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conHeader" widgetRefId="lblAssertsFailed" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Current.Test.Active" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conHeader" widgetRefId="numOpAssertsPassed" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Current.Test.Active" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conHeader" widgetRefId="numOpAssertsFailed" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Current.Test.Active" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conHeader" widgetRefId="lblAssertsPassed" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Current.Test.Active" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conHeader" widgetRefId="lblTestRunTime" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Current.Test.Active" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conHeader" widgetRefId="numOpRunTime" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Current.Test.Active" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conHeader" widgetRefId="lblRunningTest" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Current.Test.Active" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conHeader" widgetRefId="lblTestCases" attribute="visible" />
+        </Binding>
+    </Bindings>
+</BindingsSet>

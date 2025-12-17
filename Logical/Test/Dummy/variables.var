@@ -1,0 +1,28 @@
+(********************************************************************
+ * COPYRIGHT --  
+ ********************************************************************
+ * Program: utTemplate_automated
+ * File: variables.var
+ * Author: -
+ * Created: - 
+ ********************************************************************
+ * Local variables of program utTemplate_automated
+ ********************************************************************)
+(*Describe the test*)
+(*Variables used in the tests*)
+VAR
+	BusyCondition : BOOL;
+	Udint1 : UDINT := 50;
+	Udint2 : UDINT := 4294967295;
+	Dint1 : DINT := -12346;
+	Dint2 : DINT := -50;
+	Dint3 : DINT := 50;
+	DoubleVar2 : LREAL;
+	DoubleVar1 : LREAL;
+	FloatVar2 : REAL;
+	FloatVar1 : REAL;
+	wStr2 : WSTRING[10];
+	wStr1 : WSTRING[10];
+	Str2 : STRING[10];
+	Str1 : STRING[10];
+END_VAR

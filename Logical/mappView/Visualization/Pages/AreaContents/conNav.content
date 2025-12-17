@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="conNav" height="830" width="150" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.ImageList" id="imgListUnitTestStatus" top="680" left="15" height="150" zIndex="0" imageList="['LightOff.png', 'Green.png', 'Yellow.png']" imagePrefix="Media/PngLib/TrafficLight/" />
+    <Widget xsi:type="widgets.brease.ButtonBar" id="btnBarNavigation" top="0" left="0" width="150" height="675" zIndex="1">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ToggleButton" id="toggleBtnGroupUIT" top="0" left="0" width="150" height="105" zIndex="0" text="Group UIT" style="Operate" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="toggleBtnSingleUIT" top="105" left="0" width="150" height="105" zIndex="1" text="Single UIT" style="Operate" />
+      </Widgets>
+    </Widget>
+  </Widgets>
+</Content>

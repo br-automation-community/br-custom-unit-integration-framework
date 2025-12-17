@@ -1,0 +1,78 @@
+VAR CONSTANT
+	MAX_TESTSUITES : USINT := 25;
+	FILE_DEVICE : STRING[80] := 'UserTest';
+END_VAR
+(*Below Constants not be changed*)
+VAR CONSTANT
+	MAX_TESTSUITES_MIN_ONE : USINT := MAX_TESTSUITES-1;
+	SIZE_UNIT_TEST_DATA : UDINT := 1024*1024*10; (*1024*1024*10*)
+END_VAR
+VAR RETAIN
+	WebUnitTestPar : WebUnitTestCaseRetainParType;
+END_VAR
+VAR
+	WebUnitTest : WebUnitTestType;
+	fbTimeoutTimer : TON_10ms;
+	fbDatObjInfo : DatObjInfo;
+	fbDatObjCreate : DatObjCreate;
+	fbDatObjAttach : DatObjAttach;
+	fbDatObjDetach : DatObjDetach;
+	fbDatObjDelete : DatObjDelete;
+	fbFileDelete : FileDelete;
+	fbFileCreate : FileCreate;
+	fbFileWrite : FileWrite;
+	fbFileClose : FileClose;
+	fbhttpClient : httpClient;
+	fbUtWsStatistics : UtWsStatistics;
+	fbUtMgrMonitor : UtMgrMonitor;
+	fbDTStructureGetTime : DTStructureGetTime;
+	fbXmlCreateMemoryReader : xmlCreateMemoryReader;
+	fbXmlReadNextNode : xmlReadNextNode;
+	fbXmlReadAttributeNr : xmlReadAttributeNr;
+	fbXmlCloseMemoryReader : xmlCloseMemoryReader;
+	JSONerStatus : JSONer_Status_e;
+	TestSuites : TestSuitesType;
+	URI : STRING[100];
+	ResponseHeader : httpResponseHeader_t;
+	Statistics : httpStatistics_t;
+	FileName : STRING[80];
+	tempIntToString : STRING[10];
+	WriteStyleXsl : STRING[80];
+	WriteTestDuration : STRING[80];
+	TestSuiteName : STRING[80];
+	AssignTestSuiteStatus : wutTestSuiteStatusEnum;
+	FileIdent : UDINT;
+	DatObjIdent : UDINT;
+	pDatObjMemory : UDINT;
+	ResponseDataLen : UDINT;
+	TimeInDTStructure : DTStructure;
+	StartingTimeDTStructure : DTStructure;
+	uiTestStartingTime : UDINT;
+	CurrentClockInMs : UDINT;
+	step : UINT;
+	SuffixDateTime : BOOL;
+	DatObjFound : BOOL;
+	TimeOutEnable : BOOL;
+	TimeInMsToString : UDINT;
+	TestDurationInMs : UDINT;
+	RunTimeInMs : UINT;
+	RunTimeInHr : UINT;
+	RunTimeInMin : USINT;
+	RunTimeInSec : USINT;
+	ReportLength : UDINT;
+	adrString : UDINT;
+	nextStrCatAdr : UDINT;
+	StyleXslStrLen : UDINT;
+	TestDurationStrLen : UDINT;
+	CreateReader : BOOL;
+	xmlIdent : UDINT;
+	ElementName : STRING[80];
+	ElementValue : STRING[80];
+	AttributeName : STRING[80];
+	AttributeValue : STRING[80];
+	TestSuiteFoundOnce : BOOL;
+	LastTestSuiteInfo : USINT;
+	index : USINT;
+	TestSuiteNotCfg : BOOL;
+	CfgTestIndex : USINT;
+END_VAR

@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ldef:Layout id="layoutMain" height="900" width="1500" xmlns:ldef="http://www.br-automation.com/iat2015/layoutDefinition/v2">
+  <Areas>
+    <Area id="areaHeader" height="70" width="1500" left="0" top="0" zIndex="0" />
+    <Area id="areaNavigation" left="0" top="70" width="150" height="830" zIndex="1" />
+    <Area id="areaMain" left="150" top="70" width="1350" height="830" zIndex="2" />
+  </Areas>
+</ldef:Layout>

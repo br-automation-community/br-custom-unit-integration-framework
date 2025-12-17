@@ -1,0 +1,589 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EventBindingSet id="evBindSingleUIT" xmlns="http://www.br-automation.com/iat2014/eventbinding/v2" xmlns:types="http://www.br-automation.com/iat2015/widgetTypes/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <Bindings>    
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conSingleUIT" widgetRefId="btnAvaiTestItem1" event="DoubleClick" />
+            <EventHandler>
+                <Sequence>
+                    <Step order="0">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.SelItemIdx" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="1" />
+                            </Target>
+                        </Action>
+                    </Step>
+                    <Step order="1">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Cmd.SelTest" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" /> 
+                            </Target>
+                        </Action>
+                    </Step>
+                </Sequence>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conSingleUIT" widgetRefId="btnAvaiTestItem2" event="DoubleClick" />
+            <EventHandler>
+                <Sequence>
+                    <Step order="0">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.SelItemIdx" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="2" />
+                            </Target>
+                        </Action>
+                    </Step>
+                    <Step order="1">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Cmd.SelTest" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" /> 
+                            </Target>
+                        </Action>
+                    </Step>
+                </Sequence>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conSingleUIT" widgetRefId="btnAvaiTestItem3" event="DoubleClick" />
+            <EventHandler>
+                <Sequence>
+                    <Step order="0">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.SelItemIdx" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="3" />
+                            </Target>
+                        </Action>
+                    </Step>
+                    <Step order="1">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Cmd.SelTest" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" /> 
+                            </Target>
+                        </Action>
+                    </Step>
+                </Sequence>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conSingleUIT" widgetRefId="btnAvaiTestItem4" event="DoubleClick" />
+            <EventHandler>
+                <Sequence>
+                    <Step order="0">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.SelItemIdx" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="4" />
+                            </Target>
+                        </Action>
+                    </Step>
+                    <Step order="1">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Cmd.SelTest" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" /> 
+                            </Target>
+                        </Action>
+                    </Step>
+                </Sequence>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conSingleUIT" widgetRefId="btnAvaiTestItem5" event="DoubleClick" />
+            <EventHandler>
+                <Sequence>
+                    <Step order="0">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.SelItemIdx" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="5" />
+                            </Target>
+                        </Action>
+                    </Step>
+                    <Step order="1">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Cmd.SelTest" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" /> 
+                            </Target>
+                        </Action>
+                    </Step>
+                </Sequence>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conSingleUIT" widgetRefId="btnAvaiTestItem6" event="DoubleClick" />
+            <EventHandler>
+                <Sequence>
+                    <Step order="0">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.SelItemIdx" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="6" />
+                            </Target>
+                        </Action>
+                    </Step>
+                    <Step order="1">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Cmd.SelTest" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" /> 
+                            </Target>
+                        </Action>
+                    </Step>
+                </Sequence>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conSingleUIT" widgetRefId="btnAvaiTestItem7" event="DoubleClick" />
+            <EventHandler>
+                <Sequence>
+                    <Step order="0">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.SelItemIdx" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="7" />
+                            </Target>
+                        </Action>
+                    </Step>
+                    <Step order="1">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Cmd.SelTest" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" /> 
+                            </Target>
+                        </Action>
+                    </Step>
+                </Sequence>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conSingleUIT" widgetRefId="btnAvaiTestItem8" event="DoubleClick" />
+            <EventHandler>
+                <Sequence>
+                    <Step order="0">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.SelItemIdx" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="8" />
+                            </Target>
+                        </Action>
+                    </Step>
+                    <Step order="1">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Cmd.SelTest" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" /> 
+                            </Target>
+                        </Action>
+                    </Step>
+                </Sequence>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conSingleUIT" widgetRefId="btnAvaiTestItem9" event="DoubleClick" />
+            <EventHandler>
+                <Sequence>
+                    <Step order="0">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.SelItemIdx" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="9" />
+                            </Target>
+                        </Action>
+                    </Step>
+                    <Step order="1">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Cmd.SelTest" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" /> 
+                            </Target>
+                        </Action>
+                    </Step>
+                </Sequence>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conSingleUIT" widgetRefId="btnAvaiTestItem10" event="DoubleClick" />
+            <EventHandler>
+                <Sequence>
+                    <Step order="0">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.SelItemIdx" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="10" />
+                            </Target>
+                        </Action>
+                    </Step>
+                    <Step order="1">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Cmd.SelTest" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" /> 
+                            </Target>
+                        </Action>
+                    </Step>
+                </Sequence>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conSingleUIT" widgetRefId="btnAvaiTestItem11" event="DoubleClick" />
+            <EventHandler>
+                <Sequence>
+                    <Step order="0">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.SelItemIdx" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="11" />
+                            </Target>
+                        </Action>
+                    </Step>
+                    <Step order="1">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Cmd.SelTest" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" /> 
+                            </Target>
+                        </Action>
+                    </Step>
+                </Sequence>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conSingleUIT" widgetRefId="btnAvaiTestItem12" event="DoubleClick" />
+            <EventHandler>
+                <Sequence>
+                    <Step order="0">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.SelItemIdx" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="12" />
+                            </Target>
+                        </Action>
+                    </Step>
+                    <Step order="1">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Cmd.SelTest" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" /> 
+                            </Target>
+                        </Action>
+                    </Step>
+                </Sequence>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conSingleUIT" widgetRefId="btnAvaiTestItem13" event="DoubleClick" />
+            <EventHandler>
+                <Sequence>
+                    <Step order="0">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.SelItemIdx" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="13" />
+                            </Target>
+                        </Action>
+                    </Step>
+                    <Step order="1">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Cmd.SelTest" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" /> 
+                            </Target>
+                        </Action>
+                    </Step>
+                </Sequence>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conSingleUIT" widgetRefId="btnAvaiTestItem14" event="DoubleClick" />
+            <EventHandler>
+                <Sequence>
+                    <Step order="0">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.SelItemIdx" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="14" />
+                            </Target>
+                        </Action>
+                    </Step>
+                    <Step order="1">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Cmd.SelTest" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" /> 
+                            </Target>
+                        </Action>
+                    </Step>
+                </Sequence>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conSingleUIT" widgetRefId="btnAvaiTestItem15" event="DoubleClick" />
+            <EventHandler>
+                <Sequence>
+                    <Step order="0">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.SelItemIdx" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="15" />
+                            </Target>
+                        </Action>
+                    </Step>
+                    <Step order="1">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Cmd.SelTest" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" /> 
+                            </Target>
+                        </Action>
+                    </Step>
+                </Sequence>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conSingleUIT" widgetRefId="btnAvaiTestItem16" event="DoubleClick" />
+            <EventHandler>
+                <Sequence>
+                    <Step order="0">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.SelItemIdx" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="16" />
+                            </Target>
+                        </Action>
+                    </Step>
+                    <Step order="1">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Cmd.SelTest" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" /> 
+                            </Target>
+                        </Action>
+                    </Step>
+                </Sequence>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conSingleUIT" widgetRefId="btnAvaiTestItem17" event="DoubleClick" />
+            <EventHandler>
+                <Sequence>
+                    <Step order="0">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.SelItemIdx" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="17" />
+                            </Target>
+                        </Action>
+                    </Step>
+                    <Step order="1">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Cmd.SelTest" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" /> 
+                            </Target>
+                        </Action>
+                    </Step>
+                </Sequence>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conSingleUIT" widgetRefId="btnAvaiTestItem18" event="DoubleClick" />
+            <EventHandler>
+                <Sequence>
+                    <Step order="0">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.SelItemIdx" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="18" />
+                            </Target>
+                        </Action>
+                    </Step>
+                    <Step order="1">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Cmd.SelTest" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" /> 
+                            </Target>
+                        </Action>
+                    </Step>
+                </Sequence>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conSingleUIT" widgetRefId="btnAvaiTestItem19" event="DoubleClick" />
+            <EventHandler>
+                <Sequence>
+                    <Step order="0">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.SelItemIdx" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="19" />
+                            </Target>
+                        </Action>
+                    </Step>
+                    <Step order="1">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Cmd.SelTest" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" /> 
+                            </Target>
+                        </Action>
+                    </Step>
+                </Sequence>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conSingleUIT" widgetRefId="btnAvaiTestItem20" event="DoubleClick" />
+            <EventHandler>
+                <Sequence>
+                    <Step order="0">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.SelItemIdx" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="20" />
+                            </Target>
+                        </Action>
+                    </Step>
+                    <Step order="1">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Cmd.SelTest" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" /> 
+                            </Target>
+                        </Action>
+                    </Step>
+                </Sequence>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conSingleUIT" widgetRefId="btnAvaiTestItem21" event="DoubleClick" />
+            <EventHandler>
+                <Sequence>
+                    <Step order="0">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.SelItemIdx" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="21" />
+                            </Target>
+                        </Action>
+                    </Step>
+                    <Step order="1">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Cmd.SelTest" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" /> 
+                            </Target>
+                        </Action>
+                    </Step>
+                </Sequence>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conSingleUIT" widgetRefId="btnAvaiTestItem22" event="DoubleClick" />
+            <EventHandler>
+                <Sequence>
+                    <Step order="0">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.SelItemIdx" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="22" />
+                            </Target>
+                        </Action>
+                    </Step>
+                    <Step order="1">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Cmd.SelTest" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" /> 
+                            </Target>
+                        </Action>
+                    </Step>
+                </Sequence>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conSingleUIT" widgetRefId="btnAvaiTestItem23" event="DoubleClick" />
+            <EventHandler>
+                <Sequence>
+                    <Step order="0">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.SelItemIdx" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="23" />
+                            </Target>
+                        </Action>
+                    </Step>
+                    <Step order="1">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Cmd.SelTest" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" /> 
+                            </Target>
+                        </Action>
+                    </Step>
+                </Sequence>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conSingleUIT" widgetRefId="btnAvaiTestItem24" event="DoubleClick" />
+            <EventHandler>
+                <Sequence>
+                    <Step order="0">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.SelItemIdx" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="24" />
+                            </Target>
+                        </Action>
+                    </Step>
+                    <Step order="1">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Cmd.SelTest" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" /> 
+                            </Target>
+                        </Action>
+                    </Step>
+                </Sequence>
+            </EventHandler>
+        </EventBinding>
+        <EventBinding>
+            <Source xsi:type="widgets.brease.Button.Event" contentRefId="conSingleUIT" widgetRefId="btnAvaiTestItem25" event="DoubleClick" />
+            <EventHandler>
+                <Sequence>
+                    <Step order="0">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Par.SelItemIdx" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="25" />
+                            </Target>
+                        </Action>
+                    </Step>
+                    <Step order="1">
+                        <Action>
+                            <Target xsi:type="opcUa.NodeAction" refId="::wsUnitTest:WebUnitTest.Cmd.SelTest" >
+                                <Method xsi:type="opcUa.NodeAction.SetValueBool" value="true" /> 
+                            </Target>
+                        </Action>
+                    </Step>
+                </Sequence>
+            </EventHandler>
+        </EventBinding>
+    
+        <!--
+        <EventBinding>
+        <Source xsi:type="" event="" />
+        <EventHandler>
+        <Action>
+        <Target xsi:type="">
+        <Method xsi:type="" />
+        </Target>
+        </Action>
+        </EventHandler>
+        </EventBinding>
+        -->
+
+        <!-- **********************************************************
+        * source templates => copy them to your EventBinding Source
+        * change elements to your requirements
+        * for further possible Events refer to help system
+        ********************************************************** -->
+        <!--<Source xsi:type="opcUa.Event" refId="::Program:boolVariableEvent" event="ValueChanged" />-->
+
+        <!--<Source xsi:type="session.Event" refId="sessionVariable" event="ValueChanged" />-->
+
+        <!--<Source xsi:type="widgets.brease.Button.Event" contentRefId="Content1" widgetRefId="Button1" event="Click" />-->
+
+        <!-- **********************************************************
+        * target templates => copy them to your EventBinding Action
+        * change elements to your requirements 
+        * for further possible Actions refer to help system
+        ********************************************************** -->
+        <!--<Target xsi:type="opcUa.NodeAction" refId="::Program:Variable1" >
+        <Method xsi:type="opcUa.NodeAction.SetValueNumber" value="37.1" />
+        </Target>-->
+
+        <!--<Target xsi:type="session.VariableAction" refId="Variable1" >
+        <Method xsi:type="session.VariableAction.SetValueNumber" value="4.8" />
+        </Target>-->
+
+        <!--<Target xsi:type="clientSystem.Action">
+        <Method xsi:type="clientSystem.Action.OpenDialog" dialogId="dialog1" mode="modal" />
+        </Target>-->
+
+        <!--<Target xsi:type="clientSystem.Action">
+        <Method xsi:type="clientSystem.Action.Navigate" pageId="Page1" />
+        </Target>-->
+
+        <!--<Target xsi:type="widgets.brease.Button.Action" contentRefId="Content1" widgetRefId="Button1" >
+        <Method xsi:type="widgets.brease.Button.Action.SetEnable" value="true" />
+        </Target>-->
+
+        <!--<Target xsi:type="clientSystem.Action">
+        <Method xsi:type="clientSystem.Action.ShowMessageBox" type="OKCancel" message="Messagetext" header="Warning!" icon="Warning"  />
+        </Target>
+        <Result>
+        <ResultHandler condition="result = 4">
+				
+        </ResultHandler>
+        </Result>-->
+
+    </Bindings>
+</EventBindingSet>

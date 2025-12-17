@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<Package xmlns="http://br-automation.co.at/AS/Package">
+  <Objects>
+    <Object Type="File">UITmacro.h</Object>
+    <Object Type="File">UITGeneral.h</Object>
+    <Object Type="File">UITTextMsg.h</Object>
+    <Object Type="File">UITAwait.h</Object>
+    <Object Type="File">UITExpect.h</Object>
+    <Object Type="File">UITAssert.h</Object>
+  </Objects>
+</Package>

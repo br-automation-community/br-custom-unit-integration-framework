@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="conHeader" height="70" width="1500" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.DateTimeOutput" id="dtDateOutput" top="5" left="1100" width="400" zIndex="0" format="dddd d. MMMM yyyy" textAlign="right" fontSize="24px" />
+    <Widget xsi:type="widgets.brease.DateTimeOutput" id="dtTimeOutput" top="35" left="1130" width="370" zIndex="1" format="T" textAlign="right" fontSize="24px" />
+    <Widget xsi:type="widgets.brease.Label" id="lblRunningTest" top="5" left="0" width="150" zIndex="2" text="Running Test:" fontSize="20px" style="Caption" />
+    <Widget xsi:type="widgets.brease.TextOutput" id="txtOpRunningTest" top="35" left="0" width="400" zIndex="3" value="default8901234567890123456789012345" textAlign="left" fontSize="20px" padding="5px" />
+    <Widget xsi:type="widgets.brease.Label" id="lblTestCases" top="5" left="500" width="120" zIndex="4" text="Test Cases:" fontSize="20px" style="Caption" />
+    <Widget xsi:type="widgets.brease.Label" id="lblAssertsFailed" top="5" left="750" width="160" zIndex="5" text="Failed Asserts:" fontSize="20px" style="Caption" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="numOpTestCases" top="5" left="620" width="70" zIndex="6" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':0,'minimumIntegerDigits':1}}" textAlign="right" fontSize="20px" padding="0px" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="numOpAssertsFailed" top="0" left="910" width="70" zIndex="7" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':0,'minimumIntegerDigits':1}}" fontSize="20px" padding="0px" />
+    <Widget xsi:type="widgets.brease.Label" id="lblAssertsPassed" top="35" left="750" width="160" zIndex="8" text="Passed Asserts:" fontSize="20px" style="Caption" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="numOpAssertsPassed" top="35" left="910" width="70" zIndex="9" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':0,'minimumIntegerDigits':1}}" fontSize="20px" padding="0px" />
+    <Widget xsi:type="widgets.brease.Label" id="lblTestRunTime" top="35" left="500" width="100" zIndex="10" text="RunTime:" fontSize="20px" style="Caption" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="numOpRunTime" top="35" left="615" zIndex="11" format="{'metric':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial':{'decimalPlaces':0,'minimumIntegerDigits':1},'imperial-us':{'decimalPlaces':0,'minimumIntegerDigits':1}}" unit="{'metric':'SEC','imperial':'SEC','imperial-us':'SEC'}" unitAlign="right" unitTextAlign="left" fontSize="20px" padding="0px" />
+  </Widgets>
+</Content>

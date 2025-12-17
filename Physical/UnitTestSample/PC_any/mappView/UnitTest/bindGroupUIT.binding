@@ -1,0 +1,920 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BindingsSet id="bindGroupUIT" xmlns="http://www.br-automation.com/iat2015/binding/engineering/v2" xmlns:bt="http://www.br-automation.com/iat2015/bindingListTypes/engineering/v2" xmlns:be="http://www.br-automation.com/iat2015/bindingListEmbedded/engineering/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <Bindings>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[0].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem1" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[0].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem1" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[1].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem2" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[1].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem2" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[2].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem3" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[2].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem3" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[3].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem4" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[3].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem4" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[4].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem5" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[4].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem5" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[5].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem6" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[5].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem6" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[6].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem7" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[6].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem7" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[7].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem8" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[7].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem8" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[8].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem9" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[8].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem9" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[9].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem10" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[9].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem10" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[10].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem11" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[10].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem11" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[11].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem12" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[11].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem12" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[12].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem13" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[12].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem13" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[13].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem14" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[13].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem14" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[14].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem15" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[14].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem15" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[15].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem16" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[15].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem16" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[16].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem17" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[16].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem17" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[17].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem18" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[17].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem18" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[18].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem19" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[18].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem19" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[19].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem20" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[9].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem20" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[20].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem21" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[20].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem21" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[21].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem22" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[21].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem22" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[22].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem23" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[22].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem23" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[23].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem24" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[23].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem24" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[24].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem25" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[24].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem25" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[0].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem1" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[0].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem1" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[1].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem2" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[1].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem2" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[2].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem3" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[2].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem3" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[3].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem4" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[3].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem4" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[4].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem5" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[4].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem5" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[5].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem6" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[5].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem6" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[6].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem7" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[6].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem7" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[7].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem8" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[7].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem8" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[8].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem9" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[8].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem9" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[9].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem10" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[9].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem10" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[10].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem11" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[10].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem11" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[11].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem12" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[11].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem12" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[12].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem13" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[12].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem13" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[13].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem14" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[13].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem14" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[14].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem15" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[14].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem15" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[15].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem16" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[15].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem16" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[16].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem17" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[16].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem17" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[17].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem18" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[17].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem18" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[18].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem19" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[18].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem19" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[19].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem20" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[9].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem20" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[20].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem21" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[20].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem21" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[21].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem22" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[21].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem22" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[22].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem23" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[22].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem23" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[23].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem24" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[23].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem24" attribute="visible" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[24].Name" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem25" attribute="text" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[24].Visible" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem25" attribute="visible" />
+        </Binding>
+        <Binding mode="twoWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Cmd.Refresh" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="pushBtnRefresh" attribute="value" />
+        </Binding>
+        <Binding mode="twoWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Cmd.AddAll" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="pushBtnAddAll" attribute="value" />
+        </Binding>
+        <Binding mode="twoWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Cmd.RemoveAll" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="pushBtnRemoveAll" attribute="value" />
+        </Binding>
+        <Binding mode="twoWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Cmd.CfgTest" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="pushBtnCfgUnitTestRun" attribute="value" />
+        </Binding>
+        <Binding mode="twoWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTestPar.DisableSuffixDateTime" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="chkBoxSuffixDateTime" attribute="value" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.EnButton.RunTest" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="pushBtnCfgUnitTestRun" attribute="enable" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.EnButton.TestItems" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="grpBoxAvailTestItem" attribute="enable" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.EnButton.TestItems" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="grpBoxConfigTestItem" attribute="enable" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.EnButton.TestItems" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="pushBtnRemoveAll" attribute="enable" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.EnButton.TestItems" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="pushBtnAddAll" attribute="enable" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.EnButton.TestItems" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="pushBtnRefresh" attribute="enable" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Current.Location.TestSetName" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="txtOpCurrentTestSet" attribute="value" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Current.Location.TestCaseName" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="txtOpCurrentTestCase" attribute="value" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Current.Location.LineNumber" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="numOpCurrentTestLineNumber" attribute="value" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Current.Location.File" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="txtOpCurrentTestFileName" attribute="value" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Cfg.TestItems.Scale.Aborted" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="linGaugeTestItems" attribute="scaleArea3" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Cfg.TestItems.Scale.Failed" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="linGaugeTestItems" attribute="scaleArea2" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Cfg.TestItems.Scale.Passed" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="linGaugeTestItems" attribute="scaleArea1" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Cfg.TestCase.Scale.Skipped" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="linGaugeTestCases" attribute="scaleArea4" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Cfg.TestCase.Scale.Aborted" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="linGaugeTestCases" attribute="scaleArea3" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Cfg.TestCase.Scale.Failed" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="linGaugeTestCases" attribute="scaleArea2" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Cfg.TestCase.Scale.Passed" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="linGaugeTestCases" attribute="scaleArea1" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Cfg.Assert.Scale.Aborted" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="linGaugeTestAsserts" attribute="scaleArea3" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Cfg.Assert.Scale.Failed" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="linGaugeTestAsserts" attribute="scaleArea2" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Cfg.Assert.Scale.Passed" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="linGaugeTestAsserts" attribute="scaleArea1" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Cfg.LastItemCnt" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="numOpCompletedTestItems" attribute="value" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Cfg.TotalItemCnt" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="numOpCfgTestItems" attribute="value" />
+        </Binding>
+        
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Cfg.TestCase.Count.Aborted" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="numOpTestCasesAborted" attribute="value" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Cfg.TestCase.Count.Failed" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="numOpTestCasesFailed" attribute="value" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Cfg.TestCase.Count.Passed" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="numOpTestCasesPassed" attribute="value" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Cfg.TestCase.Count.Total" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="numOpTestCasesTotal" attribute="value" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Cfg.TestCase.Count.Skipped" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="numOpTestCasesSkipped" attribute="value" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Cfg.Assert.Count.Total" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="numOpTestAssertsTotal" attribute="value" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Cfg.Assert.Count.Passed" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="numOpTestAssertsPassed" attribute="value" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Cfg.Assert.Count.Failed" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="numOpTestAssertsFailed" attribute="value" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Cfg.Assert.Count.Aborted" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="numOpTestAssertsAborted" attribute="value" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Cfg.Assert.Percent.Total" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="numOpTestAssertsTotalPercent" attribute="value" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Cfg.Assert.Percent.Passed" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="numOpTestAssertsPassedPercent" attribute="value" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Cfg.Assert.Percent.Failed" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="numOpTestAssertsFailedPercent" attribute="value" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Cfg.Assert.Percent.Aborted" attribute="value" />
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="numOpTestAssertsAbortedPercent" attribute="value" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[0].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem1" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[1].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem2" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[2].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem3" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[3].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem4" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[4].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem5" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[5].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem6" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[6].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem7" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[7].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem8" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[8].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem9" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[9].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem10" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[10].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem11" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[11].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem12" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[12].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem13" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[13].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem14" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[14].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem15" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[15].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem16" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[16].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem17" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[17].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem18" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[18].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem19" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[19].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem20" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[20].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem21" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[21].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem22" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[22].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem23" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[23].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem24" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Available[24].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnAvaiTestItem25" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[0].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem1" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[1].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem2" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[2].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem3" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[3].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem4" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[4].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem5" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[5].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem6" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[6].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem7" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[7].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem8" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[8].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem9" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[9].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem10" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[10].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem11" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[11].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem12" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[12].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem13" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[13].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem14" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[14].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem15" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[15].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem16" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[16].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem17" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[17].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem18" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[18].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem19" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[19].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem20" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[20].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem21" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[21].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem22" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[22].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem23" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[23].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem24" attribute="image" />
+        </Binding>
+        <Binding mode="oneWay">
+            <Source xsi:type="listElement">
+                <Selector xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.List.Configured[24].Status" attribute="value" />
+                <List refId="idBindListImagePath" />
+            </Source>
+            <Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="btnConfigTestItem25" attribute="image" />
+        </Binding>
+    <Binding mode="twoWay">
+<Source xsi:type="opcUa" refId="::wsUnitTest:WebUnitTest.Status.Test.Cfg.RunTimeInStr" attribute="value" />
+<Target xsi:type="brease" contentRefId="conGroupUIT" widgetRefId="txtOpDurationOfTest" attribute="value" />
+</Binding>
+</Bindings>
+</BindingsSet>

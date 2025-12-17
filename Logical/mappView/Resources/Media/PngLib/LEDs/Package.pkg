@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<Package xmlns="http://br-automation.co.at/AS/Package">
+  <Objects>
+    <Object Type="File">GlassYellow.png</Object>
+    <Object Type="File">GlassBlue.png</Object>
+    <Object Type="File">GlassGreen.png</Object>
+    <Object Type="File">GlassGrey.png</Object>
+    <Object Type="File">GlassRed.png</Object>
+    <Object Type="File">GlassBlack.png</Object>
+    <Object Type="File">TriangleYellow.png</Object>
+    <Object Type="File">ExecutionError.png</Object>
+    <Object Type="File">TriangleGreen.png</Object>
+    <Object Type="File">TimeOut.png</Object>
+    <Object Type="File">NotFound.png</Object>
+    <Object Type="File">UserAbort.png</Object>
+  </Objects>
+</Package>

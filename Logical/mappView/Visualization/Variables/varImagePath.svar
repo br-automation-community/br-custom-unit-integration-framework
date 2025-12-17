@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<VariablesSet id="svarImagePath" xmlns="http://www.br-automation.com/iat2015/session/engineering/v1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Variables>
+    <Variable name="imagePathGlassBlue" xsi:type="ANY_STRING" value="Media/PngLib/LEDs/GlassBlue.png" />
+    <Variable name="imagePathTriangleGreen" xsi:type="ANY_STRING" value="Media/PngLib/LEDs/TriangleGreen.png" />
+    <Variable name="imagePathGlassGreen" xsi:type="ANY_STRING" value="Media/PngLib/LEDs/GlassGreen.png" />
+    <Variable name="imagePathGlassGrey" xsi:type="ANY_STRING" value="Media/PngLib/LEDs/GlassGrey.png" />
+    <Variable name="imagePathGlassRed" xsi:type="ANY_STRING" value="Media/PngLib/LEDs/GlassRed.png" />
+    <Variable name="imagePathGlassBlack" xsi:type="ANY_STRING" value="Media/PngLib/LEDs/GlassBlack.png" />
+    <Variable name="imagePathExecutionError" xsi:type="ANY_STRING" value="Media/PngLib/LEDs/ExecutionError.png" />
+    <Variable name="imagePathTimeOut" xsi:type="ANY_STRING" value="Media/PngLib/LEDs/TimeOut.png" />
+    <Variable name="imagePathTestNotFound" xsi:type="ANY_STRING" value="Media/PngLib/LEDs/NotFound.png" />
+    <Variable name="imagePathUserAbort" xsi:type="ANY_STRING" value="Media/PngLib/LEDs/UserAbort.png" />
+  </Variables>
+</VariablesSet>

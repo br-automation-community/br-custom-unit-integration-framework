@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<Package xmlns="http://br-automation.co.at/AS/Package">
+  <Objects>
+    <Object Type="File">bindListImagePath.bindinglist</Object>
+    <Object Type="File">bindGroupUIT.binding</Object>
+    <Object Type="File">evBindGroupUIT.eventbinding</Object>
+    <Object Type="File">bindSingleUIT.binding</Object>
+    <Object Type="File">evBindSingleUIT.eventbinding</Object>
+    <Object Type="File">bindNav.binding</Object>
+  </Objects>
+</Package>

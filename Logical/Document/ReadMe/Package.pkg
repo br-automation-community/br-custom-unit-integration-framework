@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<Package xmlns="http://br-automation.co.at/AS/Package">
+  <Objects>
+    <Object Type="File">AutoGenerateBatch.png</Object>
+    <Object Type="File">AutoGenerateScript.png</Object>
+    <Object Type="File">BuRUnitTest.png</Object>
+    <Object Type="File">DemoDummyTestCase.png</Object>
+    <Object Type="File">DemoSetupSet.png</Object>
+    <Object Type="File">DemoTest.png</Object>
+    <Object Type="File">DemoTestCase.png</Object>
+    <Object Type="File">DemoTestSet.png</Object>
+    <Object Type="File">FileDeviceUnitTestReport.png</Object>
+    <Object Type="File">GoogleChromeProperty.png</Object>
+    <Object Type="File">LastResultAborted.png</Object>
+    <Object Type="File">LastResultExecutionError.png</Object>
+    <Object Type="File">LastResultFail.png</Object>
+    <Object Type="File">LastResultInProgress.png</Object>
+    <Object Type="File">LastResultNotFound.png</Object>
+    <Object Type="File">LastResultSuccess.png</Object>
+    <Object Type="File">LastResultTimeOut.png</Object>
+    <Object Type="File">LastResultUnknown.png</Object>
+    <Object Type="File">LastResultUserAborted.png</Object>
+    <Object Type="File">NamingUnitTest.png</Object>
+    <Object Type="File">PreBuildCallAutoGenerateScript.png</Object>
+    <Object Type="File">StyleXslFileLocation.png</Object>
+    <Object Type="File">UITGroup.png</Object>
+    <Object Type="File">UITHeader.png</Object>
+    <Object Type="File">UITSingle.png</Object>
+    <Object Type="File">UnitTestReport1.png</Object>
+    <Object Type="File">UnitTestReport2.png</Object>
+    <Object Type="File">UnitTestReport3.png</Object>
+  </Objects>
+</Package>
